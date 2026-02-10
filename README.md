@@ -190,32 +190,6 @@ The Random Forest model was used to rank gene importance, combined with fold-cha
 
 ---
 
-## 🛠️ Project Structure
-
-rna_seq_classification/
-├── data/
-│   ├── raw/
-│   └── processed/
-├── notebooks/
-│   ├── 01_data_download.ipynb
-│   ├── 02_preprocessing.ipynb
-│   ├── 03_exploratory_analysis.ipynb
-│   ├── 04_modeling.ipynb
-│   └── 05_interpretation.ipynb
-├── src/
-│   ├── __init__.py
-│   ├── data_loader.py
-│   ├── preprocessing.py
-│   ├── feature_selection.py
-│   └── models.py
-├── results/
-│   ├── figures/
-│   └── models/
-├── requirements.txt
-└── README.md
-
----
-
 ## 🔁 Reproducibility
 
 ```bash
