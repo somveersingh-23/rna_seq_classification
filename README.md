@@ -1,0 +1,2 @@
+# rna_seq_classification
+RNA SEQUENCE CLASSIFICATION ML MODEL 
