@@ -1,0 +1,35 @@
+
+RNA-SEQ DISEASE CLASSIFICATION - RESULTS SUMMARY
+================================================
+Generated: 2026-02-10 12:57:10
+
+
+DATASET
+-------
+Dataset: GSE57148 (COPD vs Normal)
+Samples: 189 (98 COPD, 91 Normal)
+Genes after filtering: 20000
+Selected features: 500
+
+
+BEST MODEL
+----------
+Model: Logistic Regression
+ROC AUC: 1.0000
+Accuracy: 1.0000
+F1 Score: 1.0000
+
+
+TOP 10 GENES
+------------
+           gene  importance
+ENSG00000016162    0.054703
+ENSG00000018246    0.041821
+ENSG00000005939    0.040952
+ENSG00000012554    0.039532
+ENSG00000011720    0.039416
+ENSG00000009456    0.038948
+ENSG00000016719    0.032721
+ENSG00000000052    0.032276
+ENSG00000012176    0.030070
+ENSG00000015981    0.029951
